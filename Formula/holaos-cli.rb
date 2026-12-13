@@ -1,26 +1,26 @@
 class HolaosCli < Formula
   desc "Run models and agents on your own computer (command line)"
   homepage "https://github.com/holaboss-ai/holaOS-app"
-  version "0.2.2"
+  version "0.2.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.2/holaos-cli-darwin-arm64"
-      sha256 "14cdbf0c46204508df26d64516140a2b31da8d672c2697001405822857c15d79"
+      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.3/holaos-cli-darwin-arm64"
+      sha256 "ef6aff14eb00e8dfb51196adcd6bb2ab9d6fba5ee651cc5ac303e93c6afc8743"
     end
     on_intel do
-      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.2/holaos-cli-darwin-amd64"
-      sha256 "67154ec3d562baf25caac17e712b0bed455ecb74ac82b358abce8f94b2e10c14"
+      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.3/holaos-cli-darwin-amd64"
+      sha256 "6f2cbc716b92b0f063b2976f49bb85761948c0af45ec458a4830b89c0b7234e9"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.2/holaos-cli-linux-arm64"
-      sha256 "3c80ee8875548148b2a77c43ca08251ce300312d9b5bf6e038eca02edb8a348d"
+      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.3/holaos-cli-linux-arm64"
+      sha256 "26fd1241df22115f5b18d313a31cc1681a3a9ebee1d233ca937afd4b34f5716c"
     end
     on_intel do
-      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.2/holaos-cli-linux-amd64"
-      sha256 "f3c6d7d084a4722e21645f7d3e570652f99b72c49e2c16d4c6fde888157f3827"
+      url "https://github.com/holaboss-ai/holaOS-app/releases/download/v0.2.3/holaos-cli-linux-amd64"
+      sha256 "707d13a7f0c708c37e44db95c569a41b6c7efbc07fa86a0def7ad8ac61dd5a4f"
     end
   end
 
