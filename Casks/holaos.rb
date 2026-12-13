@@ -1,9 +1,9 @@
 cask "holaos" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.4"
-  sha256 arm:   "1466db11141d9814eb74c49a2673ef313c72c3e5743c2f076afe850e3f0f7d2a",
-         intel: "35d680dad314a0072321783d4c19571fc8e48c61b80832d5488c795d4d47f8c6"
+  version "0.2.5"
+  sha256 arm:   "05e717c984bcde07277b9fab74108467eba77dfc815638042976bc0c0d7f4455",
+         intel: "862b3209b3d894db56ee6ec298b9173697aa1062c8a90c0df28dc4dd80099350"
 
   url "https://github.com/holaboss-ai/holaOS-app/releases/download/v#{version}/holaos-darwin-#{arch}.zip"
   name "holaOS"
